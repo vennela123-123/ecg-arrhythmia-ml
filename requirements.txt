@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+neurokit2
+wfdb
+fastapi
+uvicorn[standard]
+httpx
+pytest
+langchain
+langchain-anthropic
+langchain-openai

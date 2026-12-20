@@ -1,0 +1,3 @@
+# Only for src/cnn.py. CPU version (smaller download):
+#   pip install -r requirements-cnn.txt --index-url https://download.pytorch.org/whl/cpu
+torch

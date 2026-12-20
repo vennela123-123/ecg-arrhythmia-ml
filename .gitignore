@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+data/ptb-xl/
+data/features.csv
+models/*.joblib
+models/*.pt
